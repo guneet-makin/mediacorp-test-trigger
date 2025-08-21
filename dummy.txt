@@ -1,0 +1,3 @@
+mediacorp-test-key-123
+
+  add test key for trufflehog detection
